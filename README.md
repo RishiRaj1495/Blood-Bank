@@ -1,6 +1,6 @@
 # 🩸 BloodBank — Full-Stack Blood Bank Management System
 
-> **Built by Rishi Raj** — BTech Project  
+> **Built by Rishi Raj** 
 > React + TypeScript + Flask + Firebase Firestore + JWT Auth + Vercel
 
 A production-ready Blood Bank Management System connecting donors, recipients, and administrators. Features real-time inventory, email verification, role-based dashboards, and full admin control.
@@ -332,10 +332,10 @@ curl http://localhost:5000/api/auth/me -b cookies.txt
 {
   "userId": "...",
   "fullName": "Rishi Raj",
-  "bloodGroup": "B_POS",
+  "bloodGroup": "A_POS",
   "phone": "+91 98765 43210",
-  "dateOfBirth": "2003-01-15",
-  "address": "Ranchi, Jharkhand",
+  "dateOfBirth": "2005-09-14",
+  "address": "California, USA",
   "lastDonated": null
 }
 ```
